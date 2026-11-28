@@ -342,3 +342,132 @@ body {
     font-weight: bold;
     margin: 0;
 }
+
+/* STUDENT LIST */
+
+.studentList {
+    background-color: #151D34;
+    border: 1px solid #292D46;
+    border-radius: 12px;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/* STUDENT LIST HEADER */
+
+.studentListHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.studentTitle {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.studentTitle i {
+    font-size: 23px;
+    color: #A020F0;
+}
+
+.studentTitle h2 {
+    color: #FFFFFF;
+    font-size: 21px;
+    font-weight: bold;
+    margin: 0;
+}
+
+/* ADD STUDENT BUTTON */
+
+.addStudentBtn {
+    background-color: #7928CA;
+    color: #FFFFFF;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 7px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.addStudentBtn:hover {
+    background-color: #A020F0;
+}
+
+/* TABLE CONTAINER */
+
+.tableContainer {
+    width: 100%;
+    overflow-x: auto;
+}
+
+/* TABLE */
+
+.studentTable {
+    width: 100%;
+    border-collapse: collapse;
+    color: #FFFFFF;
+}
+
+.studentTable thead {
+    background-color: #202943;
+}
+
+.studentTable th {
+    color: #B9A5D9;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 15px 12px;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.studentTable td {
+    padding: 15px 12px;
+    font-size: 13px;
+    color: #D6D7E3;
+    border-bottom: 1px solid #292D46;
+    white-space: nowrap;
+}
+
+.studentTable tbody tr {
+    transition: 0.3s;
+}
+
+.studentTable tbody tr:hover {
+    background-color: #202943;
+}
+
+/* EDIT BUTTON */
+
+.editBtn {
+    background-color: #243C70;
+    color: #8DB5FF;
+    border: none;
+    padding: 8px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* DELETE BUTTON */
+
+.deleteBtn {
+    background-color: #51252F;
+    color: #FF8A9A;
+    border: none;
+    padding: 8px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-left: 5px;
+}
+
+/* TABLE FOOTER */
+
+.tableFooter {
+    color: #A5A8BC;
+    font-size: 12px;
+    margin-top: 18px;
+}
