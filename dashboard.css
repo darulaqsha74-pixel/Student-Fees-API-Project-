@@ -1,4 +1,6 @@
-*{
+
+/* GENERAL DESIGN  */
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -6,51 +8,62 @@
 
 body {
     font-family: Arial, sans-serif;
+    background-color: #101426;
+    color: #FFFFFF;
 }
 
-
-/*SIDEBAR DESIGN */
+/*  SIDEBAR  */
 
 .sideBar {
     width: 250px;
     height: 100vh;
+
     background-color: #101426;
     color: #FFFFFF;
+
     padding: 25px 18px;
+
     display: flex;
     flex-direction: column;
+
     position: fixed;
     top: 0;
     left: 0;
+
     border-right: 1px solid #292D46;
     box-shadow: 4px 0 15px rgba(0, 0, 0, 0.3);
+
+    text-align: center;
+    z-index: 1000;
 }
 
-/* HEADING*/
+
+/* SIDEBAR HEADING */
 
 .heading {
     display: flex;
+    flex-direction: column;
     align-items: center;
-    gap: 12px;
+
+    gap: 10px;
     padding: 10px 5px 30px;
-    border-bottom: 1px solid #292D46;
 }
 
 .heading i {
-    font-size: 34px;
+    font-size: 50px;
     color: #A020F0;
 }
 
 .heading h1 {
     font-size: 21px;
     font-weight: bold;
-
     line-height: 1.3;
 
     margin: 0;
-
     color: #FFFFFF;
+    text-align: center;
 }
+
 
 /* SIDEBAR MENU */
 
@@ -58,10 +71,13 @@ body {
     display: flex;
     align-items: center;
     gap: 15px;
+
     padding: 14px 15px;
     margin-top: 18px;
+
     border-radius: 10px;
     cursor: pointer;
+
     transition: 0.3s ease;
 }
 
@@ -73,22 +89,21 @@ body {
 .list a {
     color: #D6D7E3;
     text-decoration: none;
+
     font-size: 16px;
     font-weight: 500;
     transition: 0.3s ease;
 }
 
-/*  HOVER EFFECT  */
+
+/* HOVER EFFECT */
 
 .list:hover {
     background-color: #6820A8;
     transform: translateX(4px);
 }
 
-.list:hover i {
-    color: #FFFFFF;
-}
-
+.list:hover i,
 .list:hover a {
     color: #FFFFFF;
 }
@@ -103,84 +118,227 @@ body {
 }
 
 .image img {
+    width: 200px;
+    height: 200px;
     object-fit: contain;
     border-radius: 12px;
     background: transparent;
-    mix-blend-mode: normal;
 }
 
-/* TOP BAR */
+/*   MAIN CONTENT */
+.main-content {
+    margin-left: 250px;
+    width: calc(100% - 250px);
+    min-height: 100vh;
+    background: linear-gradient(135deg, #101426, #080D1D);
+}
+
+/*   TOP BAR    */
 
 .topBar {
     position: fixed;
-    width: 100%;
+    top: 0;
+    left: 250px;
+
+    width: calc(100% - 250px);
     height: 85px;
-    background-color: #151B2E;
+
+    background-color: #080D1D;
+
     display: flex;
     align-items: center;
     justify-content: flex-start;
+
     padding: 0 30px;
+
     border-bottom: 1px solid #292D46;
+
+    z-index: 999;
 }
 
-/* SEARCH INPUT  */
+/*   SEARCH INPUT  */
 
 .searchInput {
-    position: fixed;
+    position: relative;
+
     width: 320px;
     height: 45px;
 }
 
-
-/* Search Input Box */
-
 .searchInput input {
     width: 100%;
     height: 100%;
+
     padding: 10px 15px 10px 45px;
+
     background-color: #202943;
     color: #FFFFFF;
+
     border: 1px solid #393F5C;
     border-radius: 15px;
+
     outline: none;
     font-size: 14px;
+
     transition: 0.3s ease;
 }
-
-
-/* Placeholder */
 
 .searchInput input::placeholder {
     color: #A5A8BC;
 }
-
-
-/* Input Focus */
 
 .searchInput input:focus {
     border-color: #9333EA;
     box-shadow: 0 0 8px rgba(147, 51, 234, 0.3);
 }
 
-
-/* Search Icon */
-
 .searchInput i {
     position: absolute;
+
     left: 15px;
     top: 50%;
+
     transform: translateY(-50%);
+
     color: #A5A8BC;
     font-size: 18px;
+
     pointer-events: none;
 }
 
-.main-content{
-    margin-left: 250px;
-    width: calc(100%-250px);
+/*    DASHBOARD AREA */
+
+
+.dashBoard {
+    padding: 115px 30px 30px;
     min-height: 100vh;
 }
-.LargeAppContainer{
-    margin: auto;
-    min-height: 100vh;
+
+
+/* DASHBOARD HEADING */
+
+.dashBoardHeading {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.dashBoardHeading i {
+    font-size: 27px;
+    color: #9333EA;
+}
+
+.dashBoardHeading h1 {
+    font-size: 28px;
+    font-weight: bold;
+    color: #FFFFFF;
+    margin: 0;
+}
+
+.dashBoardHeading p {
+    flex-basis: 100%;
+    color: #A5A8BC;
+    font-size: 14px;
+    margin: 0;
+    padding-left: 39px;
+}
+/* DASHBOARD DETAILS */
+
+.detailsdiv {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-top: 30px;
+}
+
+/* COMMON CARD DESIGN */
+
+.detailsdiv > div {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 18px 15px;
+    min-height: 90px;
+    border-radius: 12px;
+    border: 1px solid rgba(255,255,255,0.08);
+}
+
+/* TOTAL STUDENTS */
+
+.item1 {
+    background: linear-gradient(135deg, #172C58, #1C3D78);
+}
+
+/* TOTAL FEES */
+
+.item2 {
+    background: linear-gradient(135deg, #301452, #512080);
+}
+
+/* TOTAL RECEIVED */
+
+.item3 {
+    background: linear-gradient(135deg, #123F37, #17634C);
+}
+
+/* OUTSTANDING */
+
+.item4 {
+    background: linear-gradient(135deg, #49301C, #704322);
+}
+
+/* ICON CIRCLE */
+
+.cardIcon {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cardIcon i {
+    font-size: 23px;
+}
+
+/* INDIVIDUAL ICON COLORS */
+
+.item1 .cardIcon {
+    background-color: #244D9B;
+    color: #8DB5FF;
+}
+
+.item2 .cardIcon {
+    background-color: #58258B;
+    color: #D7A5FF;
+}
+
+.item3 .cardIcon {
+    background-color: #16815C;
+    color: #A4FFD5;
+}
+
+.item4 .cardIcon {
+    background-color: #87521E;
+    color: #FFD49A;
+}
+
+/* CARD TEXT */
+
+.cardInfo h4 {
+    color: #C6C9D8;
+    font-size: 13px;
+    font-weight: 500;
+    margin: 0 0 7px 0;
+    white-space: nowrap;
+}
+
+.cardInfo h2 {
+    color: #FFFFFF;
+    font-size: 22px;
+    font-weight: bold;
+    margin: 0;
 }
