@@ -223,7 +223,88 @@
 
     <!--Popup div Class-->
 
-    <div class="popup">
+    <div class="popup" id="studentPopup">
+        <!-- ADD / EDIT STUDENT POPUP -->
+
+<div class="popup" id="studentPopup">
+
+    <div class="popupContent">
+
+        <div class="popupHeader">
+            <h2 id="popupTitle">
+                <i class="bi bi-person-plus-fill"></i>
+                Add Student
+            </h2>
+
+            <button type="button" class="closeBtn" id="closePopup">
+                <i class="bi bi-x-lg"></i>
+            </button>
+        </div>
+
+        <form id="studentForm">
+
+            <div class="formGrid">
+
+                <div class="formGroup">
+                    <label>Student Name <span>*</span></label>
+                    <input type="text" id="studentName"
+                           placeholder="Enter student name" required>
+                </div>
+
+                <div class="formGroup">
+                    <label>Contact Number <span>*</span></label>
+                    <input type="tel" id="contactNumber"
+                           placeholder="Enter contact number" required>
+                </div>
+
+                <div class="formGroup">
+                    <label>Select Batch <span>*</span></label>
+                    <select id="studentBatch" required>
+                        <option value="">Choose Batch</option>
+                        <option value="GDSE">GDSE</option>
+                        <option value="CMJD">CMJD</option>
+                    </select>
+                </div>
+
+                <div class="formGroup">
+                    <label>Total Fees <span>*</span></label>
+                    <input type="number" id="totalFeesInput"
+                           placeholder="Enter total fees" min="0" required>
+                </div>
+
+                <div class="formGroup">
+                    <label>EMI 1 Amount</label>
+                    <input type="number" id="emi1Amount"
+                           placeholder="Enter EMI 1 amount" min="0" value="0">
+                </div>
+
+                <div class="formGroup">
+                    <label>EMI 2 Amount</label>
+                    <input type="number" id="emi2Amount"
+                           placeholder="Enter EMI 2 amount" min="0" value="0">
+                </div>
+
+            </div>
+
+            <div class="popupButtons">
+                <button type="reset" class="resetBtn">
+                    <i class="bi bi-arrow-counterclockwise"></i>
+                    Reset
+                </button>
+
+                <button type="submit" class="saveBtn" id="saveStudentBtn">
+                    <i class="bi bi-floppy-fill"></i>
+                    Save Student
+                </button>
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+
+
     </div>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
